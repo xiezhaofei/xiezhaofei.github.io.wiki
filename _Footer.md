@@ -6,3 +6,5 @@
 - Android中将布局文件/View添加至窗口过程分析 ---- 从setContentView()谈起： http://blog.csdn.net/qinjuning/article/details/7226787
 - Android中将xml布局文件转化为View树的过程分析（上）:http://www.cnblogs.com/xiaoweiz/p/3787844.html
 - Android中将xml布局文件转化为View树的过程分析（下）-- LayoutInflater源码分析 :http://www.cnblogs.com/xiaoweiz/p/3788332.html
+-  Android LayoutInflater原理分析，带你一步步深入了解View(一) :http://blog.csdn.net/guolin_blog/article/details/12921889
+-  Android视图绘制流程完全解析，带你一步步深入了解View(二) :http://blog.csdn.net/guolin_blog/article/details/16330267
