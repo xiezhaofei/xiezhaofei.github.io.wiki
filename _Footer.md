@@ -8,3 +8,4 @@
 - Android中将xml布局文件转化为View树的过程分析（下）-- LayoutInflater源码分析 :http://www.cnblogs.com/xiaoweiz/p/3788332.html
 -  Android LayoutInflater原理分析，带你一步步深入了解View(一) :http://blog.csdn.net/guolin_blog/article/details/12921889
 -  Android视图绘制流程完全解析，带你一步步深入了解View(二) :http://blog.csdn.net/guolin_blog/article/details/16330267
+- Android 知识梳理：https://gold.xitu.io/post/587dbaf9570c3522010e400e
