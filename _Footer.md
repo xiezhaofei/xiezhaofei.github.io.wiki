@@ -9,3 +9,4 @@
 -  Android LayoutInflater原理分析，带你一步步深入了解View(一) :http://blog.csdn.net/guolin_blog/article/details/12921889
 -  Android视图绘制流程完全解析，带你一步步深入了解View(二) :http://blog.csdn.net/guolin_blog/article/details/16330267
 - Android 知识梳理：https://gold.xitu.io/post/587dbaf9570c3522010e400e
+-  从Android源码的角度理解应用开发（1）-Touch机制（写得极好） :http://blog.csdn.net/duo2005duo/article/details/51604119
