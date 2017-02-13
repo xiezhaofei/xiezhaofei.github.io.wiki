@@ -12,3 +12,4 @@
 - Android 知识梳理：https://gold.xitu.io/post/587dbaf9570c3522010e400e
 -  从Android源码的角度理解应用开发（1）-Touch机制（写得极好） :http://blog.csdn.net/duo2005duo/article/details/51604119
 - Android中自定义View、ViewGroup理论基础详解 ：http://blog.csdn.net/iispring/article/details/51314039
+- Android：学习AIDL，这一篇文章就够了(上) :http://www.open-open.com/lib/view/open1469493649028.html
