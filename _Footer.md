@@ -14,3 +14,4 @@
 - Android中自定义View、ViewGroup理论基础详解 ：http://blog.csdn.net/iispring/article/details/51314039
 - Android：学习AIDL，这一篇文章就够了(上) :http://www.open-open.com/lib/view/open1469493649028.html
 - Android：学习AIDL，这一篇文章就够了(下) :http://www.open-open.com/lib/view/open1469494852171.html
+- android插件化原理:https://github.com/tiann/understand-plugin-framework
