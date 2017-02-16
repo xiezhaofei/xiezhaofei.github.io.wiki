@@ -15,3 +15,5 @@
 - Android：学习AIDL，这一篇文章就够了(上) :http://www.open-open.com/lib/view/open1469493649028.html
 - Android：学习AIDL，这一篇文章就够了(下) :http://www.open-open.com/lib/view/open1469494852171.html
 - android插件化原理:https://github.com/tiann/understand-plugin-framework
+- Android动态加载技术 简单易懂的介绍方式：https://segmentfault.com/a/1190000004062866#articleHeader9
+-  基于Fragment的轻量级Android插件化框架：http://blog.csdn.net/industriously/article/details/52372747
