@@ -2,6 +2,7 @@
 ##java篇
 ###内存相关
 - Java中的逃逸分析和TLAB以及Java对象分配：http://blog.csdn.net/yangzl2008/article/details/43202969
+
 ###Java 线程
 - 【死磕Java并发】-----深入分析synchronized的实现原理:http://blog.csdn.net/chenssy/article/details/54883355
 -  java中的锁池和等待池 ：http://blog.csdn.net/emailed/article/details/4689220。
