@@ -2,6 +2,14 @@
 ##java篇
 ###内存相关
 - Java中的逃逸分析和TLAB以及Java对象分配：http://blog.csdn.net/yangzl2008/article/details/43202969
+- 深入理解java内存模型（一）——基础: http://ifeve.com/java-memory-model-1/
+- 深入理解java内存模型（二）——重排序: http://ifeve.com/java-memory-model-2/
+- 深入理解Java内存模型（三）——顺序一致性: http://ifeve.com/java-memory-model-3/
+- 深入理解Java内存模型（四）——volatile: http://ifeve.com/java-memory-model-4/
+- 深入理解java内存模型（五）——锁: http://ifeve.com/java-memory-model-5/
+- 深入理解java内存模型（六）——final: http://ifeve.com/java-memory-model-6/
+- 深入理解Java内存模型（七）——总结: http://ifeve.com/java-memory-model-7/
+
 
 ###Java 线程
 - 【死磕Java并发】-----深入分析synchronized的实现原理:http://blog.csdn.net/chenssy/article/details/54883355
