@@ -35,6 +35,9 @@
 -  基于Fragment的轻量级Android插件化框架：http://blog.csdn.net/industriously/article/details/52372747
 
 ###android binder
+- 初探Android中的binder机制：http://www.jianshu.com/p/daaee38b0cfe
+- 理解Android系统的进程间通信原理(一）----RPC中的代理模式：http://www.cnblogs.com/mandroid/archive/2011/02/24/1963357.html
+- 理解Android系统的进程间通信原理（二）----RPC机制：http://www.cnblogs.com/mandroid/archive/2011/02/26/1965428.html
 - Binder机制1---Binder原理介绍 http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0319/2619.html
 
 ##Linux
