@@ -38,6 +38,7 @@
 ###android binder
 - 初探Android中的binder机制：http://www.jianshu.com/p/daaee38b0cfe
 - Android系统RPC与Binder: http://blog.csdn.net/tankai19880619/article/details/17394727
+- Binder学习指南: http://weishu.me/2016/01/12/binder-index-for-newer/
 - Binder机制1---Binder原理介绍 http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0319/2619.html
 - Binder机制2---Binder的数据结构以及Binder驱动 ：http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0319/2620.html
 - Binder机制3---Native层 ：http://www.jcodecraeer.com/a/anzhuokaifa/androidkaifa/2015/0319/2621.html
