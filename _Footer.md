@@ -31,6 +31,7 @@
 
 ###android 插件化原理
 - android插件化原理:https://github.com/tiann/understand-plugin-framework
+- Android插件化原理解析——概要：http://weishu.me/2016/01/28/understand-plugin-framework-overview/
 - Android动态加载技术 简单易懂的介绍方式：https://segmentfault.com/a/1190000004062866#articleHeader9
 -  基于Fragment的轻量级Android插件化框架：http://blog.csdn.net/industriously/article/details/52372747
 
