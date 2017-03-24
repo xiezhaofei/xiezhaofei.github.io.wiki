@@ -9,6 +9,7 @@
 - 深入理解java内存模型（五）——锁: http://ifeve.com/java-memory-model-5/
 - 深入理解java内存模型（六）——final: http://ifeve.com/java-memory-model-6/
 - 深入理解Java内存模型（七）——总结: http://ifeve.com/java-memory-model-7/
+- 深入Java虚拟机 http://blog.csdn.net/column/details/java-vm.html
 
 
 ###Java 线程
