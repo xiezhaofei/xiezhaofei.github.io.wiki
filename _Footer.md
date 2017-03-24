@@ -11,6 +11,9 @@
 - 深入理解Java内存模型（七）——总结: http://ifeve.com/java-memory-model-7/
 - 深入Java虚拟机 http://blog.csdn.net/column/details/java-vm.html
 
+### 计算机基础
+- 网络协议 ：http://blog.csdn.net/column/details/internetprotocal.html
+
 
 ###Java 线程
 - 【死磕Java并发】-----深入分析synchronized的实现原理:http://blog.csdn.net/chenssy/article/details/54883355
