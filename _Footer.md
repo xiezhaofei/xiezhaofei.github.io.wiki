@@ -13,6 +13,7 @@
 
 ### 计算机基础
 - 网络协议 ：http://blog.csdn.net/column/details/internetprotocal.html
+- 剑指offer ：http://blog.csdn.net/column/details/mmc-offer.html
 
 
 ###Java 线程
