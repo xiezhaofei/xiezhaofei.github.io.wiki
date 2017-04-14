@@ -16,9 +16,13 @@
 - 剑指offer ：http://blog.csdn.net/column/details/mmc-offer.html
 
 
-###Java 线程
+### Java 线程
 - 【死磕Java并发】-----深入分析synchronized的实现原理:http://blog.csdn.net/chenssy/article/details/54883355
 -  java中的锁池和等待池 ：http://blog.csdn.net/emailed/article/details/4689220。
+
+### Java语言和虚拟机规范
+- Java语言和虚拟机规范 http://docs.oracle.com/javase/specs/index.html
+
 
 ## Android篇
 ### Android view
