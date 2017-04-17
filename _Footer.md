@@ -60,3 +60,6 @@
 
 ## Linux
 - Linux工具快速教程:http://linuxtools-rst.readthedocs.io/zh_CN/latest/index.html
+
+## other
+- 如何分析、定位Android Native Crash http://crash.163.com/index.do#news/!newsId=2
