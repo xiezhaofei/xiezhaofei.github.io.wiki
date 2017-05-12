@@ -23,6 +23,9 @@
 ### Java语言和虚拟机规范
 - Java语言和虚拟机规范 http://docs.oracle.com/javase/specs/index.html
 
+### 其他
+- [总结]FFMPEG视音频编解码零基础学习方法 http://blog.csdn.net/leixiaohua1020/article/details/15811977
+
 
 ## Android篇
 ### Android view
